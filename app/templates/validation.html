@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reconhecimento Facial</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Reconhecimento Facial</h1>
+        
+        <div class="content">
+            <div class="webcam-section">
+                <h2>Câmera</h2>
+                <video id="webcam" autoplay playsinline></video>
+                <button id="captureBtn" class="btn btn-primary">Capturar Foto</button>
+            </div>
+            
+            <div class="results-section">
+                <h2>Resultado</h2>
+                <canvas id="canvas" style="display: none;"></canvas>
+                <img id="capturedImage" style="display: none;">
+                <div id="result" class="result-box"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
